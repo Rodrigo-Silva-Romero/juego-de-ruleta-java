@@ -1,0 +1,11 @@
+AplicacionRuleta/out/
+AplicacionRuleta/target/
+AplicacionRuleta/build/
+AplicacionRuleta/tmp-classes/
+AplicacionRuleta/.idea/
+AplicacionRuleta/*.iml
+AplicacionRuleta/.classpath
+AplicacionRuleta/.project
+AplicacionRuleta/.settings/
+AplicacionRuleta/nbproject/private/
+AplicacionRuleta/*.log
