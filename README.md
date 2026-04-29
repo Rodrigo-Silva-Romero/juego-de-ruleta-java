@@ -60,6 +60,11 @@ Las apuestas se crean mediante fábricas concretas según el tipo seleccionado e
 
 Se utiliza para resolver qué fábrica y qué estrategia corresponde aplicar según el tipo de apuesta.
 
+## Requisitos
+
+- Java 17 instalado
+- Maven (opcional si se utiliza un IDE)
+
 ## Cómo ejecutar la aplicación
 
 ### Desde un IDE
@@ -73,7 +78,7 @@ El proyecto puede abrirse y ejecutarse en:
 
 Pasos:
 
-1. Abrir la carpeta `AplicacionRuleta`
+1. Abrir la carpeta raíz del proyecto AplicacionRuleta
 2. Seleccionar `JDK 17` como versión de Java del proyecto
 3. Ejecutar la clase principal `inicio.Inicio`
 
@@ -86,6 +91,16 @@ powershell -ExecutionPolicy Bypass -File .\AplicacionRuleta\run.ps1
 ```
 
 Ese comando compila el proyecto y abre la aplicación.
+
+### Notas para ejecución en IntelliJ IDEA
+
+Si el IDE no reconoce la clase principal o no aparece la opción de ejecución:
+
+- Verificar que la carpeta `src` esté marcada como "Sources Root"
+  (Click derecho sobre `src` → Mark Directory as → Sources Root)
+
+- Si el proyecto no carga correctamente, asegurarse de importar el `pom.xml` como proyecto Maven
+  (Click derecho en `pom.xml` → Add as Maven Project)
 
 ## Tests
 
